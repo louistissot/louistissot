@@ -11,7 +11,9 @@
 
 📊 I measure it in public: [benchmark harnesses](https://github.com/pastdotdev/benchmarks) and [DolphinBench results](https://github.com/pastdotdev/dolphinbench-results), public API only.
 
-🎛️ On the side, I keep old hardware alive: an [open-source macOS driver](https://github.com/louistissot/quad-capture-macos-silicon-driver) for the Roland QUAD-CAPTURE on Apple Silicon.
+🎮 On the side, I make video games in Unity with Claude Code, run like a small game studio: parallel sessions as the team, playtests and release candidates. I published the setup as [claude-code-unity-studio](https://github.com/louistissot/claude-code-unity-studio).
+
+🎛️ I also keep old hardware alive: an [open-source macOS driver](https://github.com/louistissot/quad-capture-macos-silicon-driver) for the Roland QUAD-CAPTURE on Apple Silicon.
 
 ---
 
