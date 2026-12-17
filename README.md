@@ -5,15 +5,36 @@
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/louistissot/)&nbsp;
 [![X](https://img.shields.io/badge/@louistiss0t-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/louistiss0t)
 
-🧠 I build [past.dev](https://past.dev), a long-term memory API for AI agents. Your agents keep what they learned, and recall it with dated sources.
+**Founder & Product.** I build [past.dev](https://past.dev), a long-term memory API for AI agents. Your agents keep what they learned, and recall it with dated sources.
 
-🔌 I ship the connectors that put that memory into the tools developers use: Claude Code, Codex, Cursor, JetBrains, Copilot, Devin, n8n, LangChain, LlamaIndex, CrewAI, Dify and the Vercel AI SDK.
+🔌 I ship the connectors that put that memory into the tools people already use: Claude Code, Codex, Cursor, JetBrains, Copilot, Devin, Zapier, n8n, LangChain, LlamaIndex, CrewAI, Dify and the Vercel AI SDK.
 
 📊 I measure it in public: [benchmark harnesses](https://github.com/pastdotdev/benchmarks) and [DolphinBench results](https://github.com/pastdotdev/dolphinbench-results), public API only.
 
 🎮 On the side, I make video games in Unity with Claude Code, run like a small game studio: parallel sessions as the team, playtests and release candidates. I published the setup as [claude-code-unity-studio](https://github.com/louistissot/claude-code-unity-studio).
 
 🎛️ I also keep old hardware alive: an [open-source macOS driver](https://github.com/louistissot/quad-capture-macos-silicon-driver) for the Roland QUAD-CAPTURE on Apple Silicon.
+
+---
+
+<b>🧭 How I do product</b>
+
+- **Customer discovery.** I talk to the people who sign up, and every week I write down who uses past.dev, for which use case, and where it saves them time.
+- **Market research.** Competitor teardowns, ideal customer profiles, use cases by sector, and what builders do with memory at hackathons.
+- **Requirements.** Every feature starts as a spec and Given/When/Then stories before any code. I design the screens myself, and each test is tagged to the scenario it proves.
+- **Experiments.** A/B tests on onboarding, on sign-up copy, and on the product itself: recall on and off on alternate days, on real coding sessions. When a test shows no gain, I stop it.
+- **Analytics.** The funnel from first visit to first API call, daily conversion alerts, ad attribution, and weekly usage reports per account.
+- **Pricing and packaging.** Plans, credits, fair use, a referral program and free credits for open-source projects, priced from measured unit costs.
+- **Launches.** Integrations where users already work, use-case pages, partner showcases, and a post for each release.
+- **Quality.** Release QA every two weeks, and a daily performance report on real customer traffic.
+- **Shipping.** I write the specs and ship them with AI coding agents, from the first draft to the merged pull request.
+
+<b>📣 Recent launches</b>
+
+- [past.dev on Zapier](https://www.linkedin.com/feed/update/urn:li:activity:7531040382244126720): AI steps in your Zaps recall what your team already knows before they write.
+- [A free company brain in one prompt](https://www.linkedin.com/feed/update/urn:li:activity:7531401496274427904): paste one prompt in Claude and it builds the memory for you.
+- [Privacy by audience](https://www.linkedin.com/feed/update/urn:li:activity:7533589880325734400): each person and agent recalls only what they're allowed to see.
+- [Memory for Hermes Agent and OpenClaw](https://www.linkedin.com/feed/update/urn:li:activity:7536484589419044864): plugins that recall before each task and save what the agent did.
 
 ---
 
